@@ -1,3 +1,4 @@
+
 # 🌐 Les métiers du web
 
 Bienvenue dans notre guide consacré aux métiers du web !
@@ -62,3 +63,4 @@ Les pratiques mises en œuvre comprennent :
 Le secteur du web regroupe de nombreux métiers complémentaires qui participent ensemble à la création et à l'évolution des services numériques.
 
 Ce guide permet de mieux comprendre ces professions tout en découvrant les bonnes pratiques du travail collaboratif avec Git et GitHub.
+modif de readme
