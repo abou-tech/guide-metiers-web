@@ -8,3 +8,5 @@ Pour mener à bien ses projets, il s'appuie sur des logiciels de conception et d
 
 Quelles qualités faut-il ?
 L'empathie et le sens de l'écoute sont indispensables pour comprendre les frustrations et les attentes des utilisateurs finaux. Une grande curiosité, un esprit analytique et une capacité à résoudre des problèmes complexes sont également essentiels. Enfin, d'excellentes compétences en communication et en travail d'équipe sont requises pour collaborer efficacement avec les développeurs, les UI Designers et les chefs de produit.
+
+Ce fichier est corrigé
